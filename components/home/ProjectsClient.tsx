@@ -16,7 +16,7 @@ const ProjectsClient: React.FC<Props> = ({ projects, btnLabelMore, btnLabelLess,
 
     const [showAll, setShowAll] = useState(false);
 
-    const displayedProjects = showAll ? projects : projects.slice(0, 6);
+    const displayedProjects = showAll ? projects : projects.slice(0, 9);
 
 
     return (
