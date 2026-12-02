@@ -44,6 +44,31 @@
     "stack": ["TypeScript", "React Native", "Firebase"]
   },
   {
+    "title": "Fabiam",
+    "year": "2026",
+    "fr": "Fabiam est une application web conçue pour les étudiants du département de biologie de mon IUT. Elle leur permet de créer leurs diagrammes de fabrication étape par étape, avec les entrées, les sorties, les paramètres et, si besoin, une répartition par jour. Les diagrammes s'importent en JSON et s'exportent en JSON, PNG ou PDF.",
+    "en": "Fabiam is a web app built for students in the biology department of my IUT (University Institute of Technology). It lets them build their manufacturing process diagrams step by step, with inputs, outputs, parameters and an optional day-by-day timeline. Diagrams can be imported from JSON and exported as JSON, PNG or PDF.",
+    "source" : {
+    "title": "github",
+      "url": "https://github.com/Pyramond/Fabiam"
+    },
+    "stack": ["TypeScript", "ReactJS", "Mantine", "React Router"]
+  },
+  {
+    "title": "BUT Project",
+    "year": "2026",
+    "fr": "Projet de SAE de BUT 3 Informatique : un site web pour le département informatique, qui sert à gérer les projets étudiants (sessions, sujets, groupes, rendus). Nous avons repris le code d'anciens étudiants, puis corrigé des bugs et ajouté de nouvelles fonctionnalités.",
+    "en": "3rd-year BUT Computer Science SAE: a website for the Computer Science department to manage student projects (sessions, subjects, groups, submissions). We took over a codebase from former students, then fixed bugs and added new features.",
+    "stack": ["TypeScript", "Python", "Angular", "Django-rest", "TailwindCSS"]
+  },
+  {
+    "title": "SAE 2A",
+    "year" : "2025-2026",
+    "fr": "Projet de SAE de deuxième année de BUT Informatique. Ce projet consiste en la création d’un site web pour la gestion de l’association Comité des fêtes de Beaupont. Grâce à ce site, les utilisateurs peuvent se connecter, participer à des tâches ou événements, gérer et communiquer avec les différents membres de l’association.",
+    "en": "Second-year SAE project for the BUT in Computer Science. This project involves creating a website for managing the Comité des fêtes de Beaupont association. Through this site, users can log in, participate in tasks or events, manage and communicate with the association’s members.",
+    "stack": ["JavaScript", "ReactJS", "React Router", "Php", "Laravel", "Docker", "Nginx", "Vitest", "Storybook"]
+  },
+  {
     "title": "dayamond.fr",
     "year": "2025",
     "fr": "Ce site est une sorte de portfolio et de site de présentation. Il permet de découvrir mes projets et d'en savoir plus sur moi. À noter que mon site ne contient pas l'ensemble de mes projets, mais seulement les plus pertinents. Ce site est codé avec le framework NextJS.",
